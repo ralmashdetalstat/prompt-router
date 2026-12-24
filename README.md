@@ -55,6 +55,10 @@ is easy to test, which matters more here than flexibility.
 prouter check --rules routes.ini parses the table, prints a one line
 summary, and exits non-zero if the file is invalid.
 
+If a prompt lands on the fallback handler unexpectedly, run the same input
+with --verbose. The log line shows the route name that matched, which is
+usually enough to spot a prefix that is too short.
+
 ## Rules file format
 
 The file is INI style. A section starts a route and needs a prefix and a
